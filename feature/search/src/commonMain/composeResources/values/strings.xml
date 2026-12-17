@@ -1,0 +1,32 @@
+<resources>
+    <string name="search_placeholder">Search places and addresses</string>
+    <string name="search_back">Back</string>
+    <string name="search_clear">Clear</string>
+
+    <string name="search_idle_title">Find a place</string>
+    <string name="search_idle_body">Type a name or an address. Results come from the regions on this device.</string>
+    <string name="search_no_regions_title">No regions installed</string>
+    <string name="search_no_regions_body">Download a region to search its places and addresses offline.</string>
+    <string name="search_no_results_title">Nothing found</string>
+    <string name="search_no_results_body">No place in your regions matches “%1$s”.</string>
+    <string name="search_searching">Searching</string>
+
+    <string name="distance_meters">%1$d m</string>
+    <string name="distance_kilometers">%1$s km</string>
+    <string name="result_subtitle_separator">%1$s · %2$s</string>
+
+    <string name="category_city">City</string>
+    <string name="category_town">Town</string>
+    <string name="category_village">Village</string>
+    <string name="category_suburb">Suburb</string>
+    <string name="category_street">Street</string>
+    <string name="category_address">Address</string>
+    <string name="category_food">Food and drink</string>
+    <string name="category_shop">Shop</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_fuel">Fuel</string>
+    <string name="category_lodging">Lodging</string>
+    <string name="category_health">Health</string>
+    <string name="category_leisure">Leisure</string>
+    <string name="category_other">Place</string>
+</resources>
