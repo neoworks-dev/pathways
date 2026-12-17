@@ -1,0 +1,17 @@
+<resources>
+    <string name="map_search_placeholder">Search places and addresses</string>
+    <string name="map_open_regions">Regions</string>
+
+    <string name="map_location_show">Show my location</string>
+    <string name="map_location_follow_heading">Follow my heading</string>
+    <string name="map_location_stop_following">Stop following</string>
+
+    <string name="map_empty_title">Download a region to get started</string>
+    <string name="map_empty_body">Maps, search and routes work offline once a region is on your device.</string>
+    <string name="map_empty_action">Browse regions</string>
+
+    <string name="map_place_dropped_pin">Dropped pin</string>
+    <string name="map_place_route">Route</string>
+    <string name="map_place_close">Close</string>
+    <string name="map_place_coordinates">%1$s, %2$s</string>
+</resources>
