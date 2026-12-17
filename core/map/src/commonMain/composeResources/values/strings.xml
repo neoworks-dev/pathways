@@ -1,0 +1,4 @@
+<resources>
+    <!-- Required by the OpenStreetMap (ODbL) and OpenMapTiles (CC-BY 4.0) licenses. Keep both credits. -->
+    <string name="map_attribution">© OpenMapTiles © OpenStreetMap contributors</string>
+</resources>
