@@ -19,10 +19,14 @@ dependencyResolutionManagement {
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 // The Neoworks design system (ui-compose) is not published yet, so it is built
-// from a local checkout. Override the location in ~/.gradle/gradle.properties or
-// local.properties-style with -Pneoworks.uiCompose.path=/path/to/ui-compose.
-val uiComposePath = providers.gradleProperty("neoworks.uiCompose.path")
-    .getOrElse("../neoworks.dev/packages/ui-compose")
+// from a local checkout. Set `neoworks.uiCompose.path` in local.properties (per
+// checkout) or ~/.gradle/gradle.properties (per user); see README.md#building.
+val uiComposePathKey = "neoworks.uiCompose.path"
+val uiComposePath = file("local.properties")
+    .takeIf { it.exists() }
+    ?.let { file -> java.util.Properties().apply { file.inputStream().use(::load) }.getProperty(uiComposePathKey) }
+    ?: providers.gradleProperty(uiComposePathKey).orNull
+    ?: "../neoworks.dev/packages/ui-compose"
 check(file(uiComposePath).resolve("settings.gradle.kts").exists()) {
     "ui-compose not found at '$uiComposePath'. Set neoworks.uiCompose.path; see README.md#building."
 }

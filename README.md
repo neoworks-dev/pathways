@@ -22,7 +22,8 @@ neoworks/
   neoworks.dev/packages/ui-compose/      ← design system
 ```
 
-If it lives elsewhere, set its path in `~/.gradle/gradle.properties`:
+If it lives elsewhere, set its path in `local.properties` (this checkout) or
+`~/.gradle/gradle.properties` (all checkouts):
 
 ```properties
 neoworks.uiCompose.path=/path/to/ui-compose
