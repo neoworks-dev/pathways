@@ -12,3 +12,8 @@ kotlin {
         }
     }
 }
+
+compose.resources {
+    packageOfResClass = "dev.neoworks.pathways.feature.navigation.resources"
+    publicResClass = false
+}

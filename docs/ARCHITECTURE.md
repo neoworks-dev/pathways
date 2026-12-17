@@ -77,6 +77,24 @@ module that needs them.
    region's `map.pmtiles` as a source, `core:search` opens its `search.sqlite`,
    `core:routing` loads its GraphHopper graph on first use.
 
+## Data flow: from destination to guidance
+
+1. The route planner (`RoutePlannerViewModel`) takes the position from
+   `LocationProvider`, asks `RoutingEngine` for a route in the chosen travel
+   mode and previews it on `PathwaysMap`. Each failing `RouteResult` has its own
+   message (no downloaded region, no road nearby, no path, error).
+2. **Start** puts the route into the `ActiveRouteHolder` singleton and opens
+   guidance, a separate destination that cannot take a route as an argument.
+3. `GuidanceViewModel` feeds every fix to a `GuidanceSession`, which is plain
+   Kotlin without coroutines or platform types: `RouteProgressTracker` snaps the
+   position onto the route (distance left, time left, next maneuver),
+   `OffRouteDetector` decides with hysteresis when the traveller left it, and
+   `AnnouncementPlanner` decides when to speak, scaled by speed. Off the route,
+   the view model asks the engine for a new route and replaces the one in the
+   holder. Announcements are words-free data; the UI turns them into the user's
+   language (compose resources) and hands them to the platform `Speaker`
+   (`TextToSpeech` / `AVSpeechSynthesizer`).
+
 ## UI
 
 The Neoworks design system (`dev.neoworks.ui`, from
