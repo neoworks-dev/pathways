@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+.kotlin/
+local.properties
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.fleet/
+
+# Android
+*.apk
+*.aab
+captures/
+
+# iOS / Xcode
+xcuserdata/
+DerivedData/
+*.xcworkspace/xcuserdata/
+iosApp/Pods/
+
+# macOS
+.DS_Store
+
+# region-builder working files
+tools/region-builder/work/
+*.osm.pbf
