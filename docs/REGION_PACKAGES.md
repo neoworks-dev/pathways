@@ -85,6 +85,14 @@ CREATE VIRTUAL TABLE place_fts USING fts5(
 );
 ```
 
+How `core:search` uses it (`SqlitePlaceSearch`): the file is opened read-only with
+the bundled SQLite. A query is every typed word as a phrase, the last one as a prefix,
+ranked by `bm25(place_fts, 10, 1)` (name matches weigh ten times an address match).
+The ranker adds a bonus for `rank` and for being near the user, so **`rank` should
+range from 0 (a shop) to about 100 (a country capital)**; categories not in
+`PlaceCategory` are shown as `Other`. Reverse lookup reads the rows in a box of 30,
+100, then 300 m around the point and takes the nearest.
+
 ## On the device
 
 ```
