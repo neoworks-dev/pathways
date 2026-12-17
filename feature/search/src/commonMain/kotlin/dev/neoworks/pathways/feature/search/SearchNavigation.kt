@@ -5,6 +5,7 @@ import androidx.navigation.compose.composable
 import dev.neoworks.pathways.core.model.Place
 import kotlinx.serialization.Serializable
 import org.koin.core.module.Module
+import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
 
 /** Full-screen place search. */
@@ -18,5 +19,5 @@ fun NavGraphBuilder.searchScreen(onBack: () -> Unit, onPlaceSelected: (Place) ->
 }
 
 val searchFeatureModule: Module = module {
-    // TODO(search): viewModelOf(::SearchViewModel)
+    viewModel { SearchViewModel(placeSearch = get(), locationProvider = get(), installedRegions = get()) }
 }

@@ -47,7 +47,10 @@ an OpenStreetMap extract, see [tools/region-builder](tools/region-builder) and
 [docs/REGION_PACKAGES.md](docs/REGION_PACKAGES.md).
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
-available under the ODbL.
+available under the ODbL. The map style is [OSM Liberty](https://github.com/maputnik/osm-liberty)
+(BSD / CC-BY, © [OpenMapTiles](https://openmaptiles.org/)) with Maki icons (CC0) and
+Roboto glyphs (Apache 2.0); details in [core/map/NOTICE.md](core/map/NOTICE.md).
+The app shows "© OpenMapTiles © OpenStreetMap contributors" on the map.
 
 ## Contributing
 

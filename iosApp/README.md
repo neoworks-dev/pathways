@@ -35,4 +35,8 @@ The Xcode project is not checked in yet. To create it:
    }
    ```
 
+5. Add `NSLocationWhenInUseUsageDescription` to the app's Info.plist (for example
+   "Pathways shows where you are on the map and guides you to your destination."):
+   without it iOS ends the app when it asks for the location permission.
+
 Routing is not available on iOS yet (`RoutingEngine` returns `NoRoutingData`).

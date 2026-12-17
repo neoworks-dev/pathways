@@ -6,6 +6,7 @@ import androidx.navigation.toRoute
 import dev.neoworks.pathways.core.model.GeoPoint
 import kotlinx.serialization.Serializable
 import org.koin.core.module.Module
+import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
 
 /**
@@ -33,5 +34,5 @@ fun NavGraphBuilder.mapScreen(
 }
 
 val mapFeatureModule: Module = module {
-    // TODO(map): viewModelOf(::MapViewModel)
+    viewModel { MapViewModel(installedRegions = get(), locationProvider = get(), placeSearch = get()) }
 }

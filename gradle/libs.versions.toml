@@ -23,7 +23,8 @@ kotlinx-datetime = "0.8.0"
 ktor = "3.3.3"
 okio = "3.16.4"
 koin = "4.1.1"
-maplibre-compose = "0.12.1"
+# 0.13.x is the first line built with Kotlin 2.3 / Compose Multiplatform 1.10.
+maplibre-compose = "0.13.1"
 graphhopper = "11.0"
 desugar-jdk-libs = "2.1.5"
 spotless = "8.0.0"
@@ -47,6 +48,8 @@ androidx-work-runtime = { module = "androidx.work:work-runtime-ktx", version.ref
 androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "androidx-room" }
 androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "androidx-room" }
 androidx-sqlite-bundled = { module = "androidx.sqlite:sqlite-bundled", version.ref = "androidx-sqlite" }
+# Desktop build of the same driver, for host-side unit tests (the Android build only ships ARM/x86 libraries).
+androidx-sqlite-bundled-jvm = { module = "androidx.sqlite:sqlite-bundled-jvm", version.ref = "androidx-sqlite" }
 
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }

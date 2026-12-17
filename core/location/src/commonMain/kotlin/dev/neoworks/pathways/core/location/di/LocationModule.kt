@@ -6,5 +6,8 @@ import org.koin.dsl.module
 /** Binds [dev.neoworks.pathways.core.location.LocationProvider] for the platform. */
 val locationModule: Module =
     module {
-        // TODO(map): bind the platform LocationProvider.
+        includes(platformLocationModule)
     }
+
+/** The platform's `LocationProvider`: the Android `LocationManager` or iOS `CLLocationManager`. */
+internal expect val platformLocationModule: Module
