@@ -98,3 +98,30 @@ CREATE VIRTUAL TABLE place_fts USING fts5(
 Files are downloaded to `AppDirectories.downloads`, verified, then moved into
 place, so a region directory only ever contains complete files. Updating a
 region installs the new version next to the old one and swaps them when done.
+
+A region's directory can also hold the directories of its child regions
+(`europe/germany/map.pmtiles` next to `europe/germany/bremen/`), so installing,
+updating and deleting only touch the three entries above, never the directory as
+a whole.
+
+### How the app installs a package
+
+1. Download each file to `downloads/<id with / as ~>/<version>/<name>.part`,
+   resuming with an HTTP `Range` request if a partial file exists; the file is
+   renamed once complete. A server that ignores `Range` just restarts the file.
+2. Check size and `sha256` of every file; a mismatch deletes the file and fails
+   the download as corrupted.
+3. Build the new files in `regions/.staging/<id>/new/` (`routing.zip` is
+   unpacked into `routing/`), move the old ones to `.staging/<id>/previous/`,
+   move the new ones into the region directory, write a `committed` marker, then
+   delete the staging directory. After a crash the next start rolls back a
+   commit that has no marker.
+4. Record the region (version, size, kinds, install time) in the app database.
+
+Before starting, the app checks for free space: the files still to download, plus
+twice the size of `routing.zip` for unpacking, plus 64 MB of headroom.
+
+A catalog to try the app against is in [sample-catalog.json](sample-catalog.json)
+(its hashes are fake, so downloads from it fail verification). Point a debug
+build at your own catalog with `./gradlew :androidApp:installDebug
+-Ppathways.catalogUrl=https://example.org/catalog.json`.

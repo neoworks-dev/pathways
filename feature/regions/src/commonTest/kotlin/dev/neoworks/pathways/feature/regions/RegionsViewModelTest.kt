@@ -168,7 +168,7 @@ class RegionsViewModelTest {
     }
 
     @Test
-    fun `rows show the package size, not the size of the children`() = runTest {
+    fun `rows show the package size and not the size of the children`() = runTest {
         catalogRepository.refreshResult = Result.success(sampleCatalog)
         val viewModel = viewModel()
 
