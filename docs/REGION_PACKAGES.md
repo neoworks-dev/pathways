@@ -74,6 +74,8 @@ CREATE TABLE place (
   address   TEXT,               -- display string, e.g. 'Obernstraße 12, Bremen'
   rank      INTEGER NOT NULL    -- higher = more important (city > village > shop)
 );
+-- Reverse lookup ("what is here?") queries a small lat/lon box.
+CREATE INDEX place_lat_lon ON place(lat, lon);
 
 -- Full-text index over names and addresses; unicode61 strips diacritics.
 CREATE VIRTUAL TABLE place_fts USING fts5(
