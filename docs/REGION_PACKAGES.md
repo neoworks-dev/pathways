@@ -58,6 +58,15 @@ Served at the URL in `AppConfig.catalogUrl`. Schema version **1**.
 | `search`  | `search.sqlite` | SQLite database, see below. |
 | `routing` | `routing.zip`   | A zipped GraphHopper graph directory, extracted to `routing/` on install. Built with the same GraphHopper version as the app (`libs.versions.toml` → `graphhopper`) and the profiles `car`, `bike`, `foot`. |
 
+The routing graph contains landmark data (GraphHopper "LM") for the three profiles,
+and it is only readable by the GraphHopper version and profile setup it was built
+with: both live in `core:routing-graphhopper`, which `tools/region-builder` uses to
+build it. After changing either, rebuild the packages.
+
+`tools/region-builder` writes packages to `<root>/<region id>/<version>/` (the
+three files plus a `region.json` holding the catalog entry) and `catalog.json` to
+`<root>`; see its [README](../tools/region-builder/README.md) for a walkthrough.
+
 ### Search index (`search.sqlite`)
 
 ```sql

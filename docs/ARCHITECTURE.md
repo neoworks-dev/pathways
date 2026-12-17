@@ -24,6 +24,8 @@ core/location          LocationProvider (GPS)
 core/map               PathwaysMap composable (MapLibre)
 core/search            PlaceSearch over the regions' search indexes
 core/routing           RoutingEngine (GraphHopper on Android)
+core/routing-graphhopper  GraphHopper as plain JVM code (profiles, graph import, router),
+                       shared by core:routing and tools/region-builder
 
 tools/region-builder   JVM command line tool that builds region packages
 build-logic/           Gradle convention plugins

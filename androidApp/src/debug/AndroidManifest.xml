@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Debug builds may use a catalog served over plain http (tools/region-builder/README.md);
+         release builds keep Android's default of https only. -->
+    <application android:usesCleartextTraffic="true" />
+</manifest>
