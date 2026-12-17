@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T04:00:00Z",
+  "regions": [
+    { "id": "europe", "name": "Europe", "bbox": [-25.0, 34.0, 45.0, 72.0] },
+    { "id": "europe/germany", "name": "Germany", "bbox": [5.8, 47.2, 15.1, 55.1] },
+    {
+      "id": "europe/germany/bremen",
+      "name": "Bremen",
+      "bbox": [8.48, 53.01, 8.99, 53.61],
+      "package": {
+        "version": "2026-12-01",
+        "files": [
+          {
+            "kind": "map",
+            "url": "europe/germany/bremen/2026-12-01/map.pmtiles",
+            "sizeBytes": 41234567,
+            "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          {
+            "kind": "search",
+            "url": "europe/germany/bremen/2026-12-01/search.sqlite",
+            "sizeBytes": 9876543,
+            "sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+          },
+          {
+            "kind": "routing",
+            "url": "europe/germany/bremen/2026-12-01/routing.zip",
+            "sizeBytes": 23456789,
+            "sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+          }
+        ]
+      }
+    },
+    {
+      "id": "europe/germany/hamburg",
+      "name": "Hamburg",
+      "bbox": [9.73, 53.39, 10.33, 53.74],
+      "package": {
+        "version": "2026-12-01",
+        "files": [
+          {
+            "kind": "map",
+            "url": "europe/germany/hamburg/2026-12-01/map.pmtiles",
+            "sizeBytes": 78123456,
+            "sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+          },
+          {
+            "kind": "search",
+            "url": "europe/germany/hamburg/2026-12-01/search.sqlite",
+            "sizeBytes": 15234567,
+            "sha256": "5555555555555555555555555555555555555555555555555555555555555555"
+          },
+          {
+            "kind": "routing",
+            "url": "europe/germany/hamburg/2026-12-01/routing.zip",
+            "sizeBytes": 41234567,
+            "sha256": "6666666666666666666666666666666666666666666666666666666666666666"
+          }
+        ]
+      }
+    },
+    { "id": "europe/liechtenstein", "name": "Liechtenstein", "bbox": [9.47, 47.04, 9.64, 47.27],
+      "package": {
+        "version": "2026-11-15",
+        "files": [
+          {
+            "kind": "map",
+            "url": "europe/liechtenstein/2026-11-15/map.pmtiles",
+            "sizeBytes": 3123456,
+            "sha256": "7777777777777777777777777777777777777777777777777777777777777777"
+          },
+          {
+            "kind": "search",
+            "url": "europe/liechtenstein/2026-11-15/search.sqlite",
+            "sizeBytes": 412345,
+            "sha256": "8888888888888888888888888888888888888888888888888888888888888888"
+          }
+        ]
+      }
+    },
+    { "id": "africa", "name": "Africa", "bbox": [-26.0, -35.0, 52.0, 38.0] },
+    { "id": "africa/morocco", "name": "Morocco", "bbox": [-13.2, 27.6, -1.0, 35.9] }
+  ]
+}
