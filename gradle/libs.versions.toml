@@ -25,6 +25,9 @@ okio = "3.16.4"
 koin = "4.1.1"
 maplibre-compose = "0.12.1"
 graphhopper = "11.0"
+clikt = "5.2.1"
+sqlite-jdbc = "3.55.0.0"
+slf4j = "2.0.17"
 desugar-jdk-libs = "2.1.5"
 spotless = "8.0.0"
 ktlint = "1.7.1"
@@ -70,6 +73,9 @@ koin-compose-viewmodel = { module = "io.insert-koin:koin-compose-viewmodel", ver
 maplibre-compose = { module = "org.maplibre.compose:maplibre-compose", version.ref = "maplibre-compose" }
 graphhopper-core = { module = "com.graphhopper:graphhopper-core", version.ref = "graphhopper" }
 desugar-jdk-libs = { module = "com.android.tools:desugar_jdk_libs", version.ref = "desugar-jdk-libs" }
+clikt = { module = "com.github.ajalt.clikt:clikt", version.ref = "clikt" }
+sqlite-jdbc = { module = "org.xerial:sqlite-jdbc", version.ref = "sqlite-jdbc" }
+slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
 
 # Build logic (convention plugins) compiles against these.
 gradle-plugin-kotlin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
