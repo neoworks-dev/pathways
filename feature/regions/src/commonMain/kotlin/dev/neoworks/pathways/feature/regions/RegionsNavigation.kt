@@ -4,6 +4,7 @@ import androidx.navigation.NavGraphBuilder
 import androidx.navigation.compose.composable
 import kotlinx.serialization.Serializable
 import org.koin.core.module.Module
+import org.koin.core.module.dsl.viewModelOf
 import org.koin.dsl.module
 
 /** Browse the catalog, download regions, and manage downloaded ones. */
@@ -16,7 +17,8 @@ fun NavGraphBuilder.regionsScreen(onBack: () -> Unit) {
     }
 }
 
+/** Binds the region browser's ViewModel; needs the repositories from `dataModule`. */
 val regionsFeatureModule: Module =
     module {
-        // TODO(regions): viewModelOf(::RegionsViewModel)
+        viewModelOf(::RegionsViewModel)
     }

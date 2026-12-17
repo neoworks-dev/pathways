@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="regions_title">Offline maps</string>
+    <string name="tab_browse">Browse</string>
+    <string name="tab_downloaded">Downloaded</string>
+
+    <string name="action_back">Back</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_download">Download</string>
+    <string name="action_update">Update</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_cancel_download">Cancel download</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_delete">Delete %1$s</string>
+    <string name="action_clear_search">Clear search</string>
+
+    <string name="search_placeholder">Search all regions</string>
+    <string name="search_empty">No region matches \"%1$s\".</string>
+    <string name="breadcrumb_root">All regions</string>
+    <plurals name="region_count">
+        <item quantity="one">%1$d region</item>
+        <item quantity="other">%1$d regions</item>
+    </plurals>
+
+    <string name="size_bytes">%1$s B</string>
+    <string name="size_kilobytes">%1$s KB</string>
+    <string name="size_megabytes">%1$s MB</string>
+    <string name="size_gigabytes">%1$s GB</string>
+    <string name="progress_of">%1$s of %2$s</string>
+    <string name="percent">%1$d%</string>
+    <string name="details_separator">%1$s · %2$s</string>
+
+    <string name="status_installed">Installed</string>
+    <string name="status_update_available">Update available</string>
+    <string name="status_waiting">Waiting</string>
+    <string name="status_installing">Installing</string>
+    <string name="status_failed">Failed</string>
+    <string name="failure_network">The download was interrupted. Check your connection and try again.</string>
+    <string name="failure_storage">Not enough free storage on this device.</string>
+    <string name="failure_corrupted">The downloaded files were damaged. Try again.</string>
+    <string name="failure_unknown">Something went wrong. Try again.</string>
+
+    <string name="catalog_loading">Loading regions</string>
+    <string name="catalog_unavailable_title">The list of regions could not be loaded</string>
+    <string name="catalog_offline_message">You seem to be offline and no list has been saved on this device yet. Connect to the internet and try again.</string>
+    <string name="catalog_app_too_old_message">The region list needs a newer version of Pathways. Update the app and try again.</string>
+    <string name="catalog_invalid_message">The server sent a region list that cannot be read. Try again later.</string>
+    <string name="catalog_stale_offline">Offline. Showing the list saved on this device.</string>
+    <string name="catalog_stale_other">Could not refresh the list. Showing the one saved on this device.</string>
+
+    <string name="downloaded_storage_used">Storage used</string>
+    <string name="downloaded_section_active">Downloading</string>
+    <string name="downloaded_section_installed">On this device</string>
+    <string name="downloaded_version">Map data from %1$s</string>
+    <string name="downloaded_empty_title">No regions downloaded yet</string>
+    <string name="downloaded_empty_message">Download a region to use the map, search and navigation without a connection.</string>
+    <string name="downloaded_browse">Browse regions</string>
+
+    <string name="delete_title">Delete %1$s?</string>
+    <string name="delete_message">This frees %1$s. You can download it again later.</string>
+    <string name="delete_confirm">Delete</string>
+    <string name="delete_keep">Keep</string>
+</resources>
