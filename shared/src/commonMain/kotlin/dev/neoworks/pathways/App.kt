@@ -43,6 +43,7 @@ fun App() {
                 onBack = navController::popBackStack,
                 onStartGuidance = { navController.navigate(GuidanceRoute) },
                 onExitGuidance = { navController.popBackStack<MapRoute>(inclusive = false) },
+                onOpenRegions = { navController.navigate(RegionsRoute) },
             )
         }
     }

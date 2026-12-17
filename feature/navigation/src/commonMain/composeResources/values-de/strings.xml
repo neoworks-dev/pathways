@@ -1,0 +1,91 @@
+<resources>
+    <!-- Routenplaner -->
+    <string name="planner_title">Route nach %1$s</string>
+    <string name="planner_title_unnamed">Route zum gewählten Ort</string>
+    <string name="planner_from_location">Von deinem Standort</string>
+    <string name="planner_back">Zurück</string>
+    <string name="planner_locating">Warte auf deinen Standort …</string>
+    <string name="planner_routing">Route wird berechnet …</string>
+    <string name="planner_start">Starten</string>
+    <string name="planner_show_steps">Schritte anzeigen</string>
+    <string name="planner_hide_steps">Schritte ausblenden</string>
+    <string name="planner_retry">Erneut versuchen</string>
+    <string name="planner_open_regions">Karten laden</string>
+
+    <string name="planner_error_no_location_title">Dein Standort ist nicht verfügbar</string>
+    <string name="planner_error_no_location_hint">Schalte die Ortungsdienste ein und erlaube Pathways, deinen Standort zu verwenden. Versuche es dann erneut.</string>
+    <string name="planner_error_no_data_title">Keine heruntergeladene Region deckt diese Route ab</string>
+    <string name="planner_error_no_data_hint">Lade die Karte dieses Gebiets herunter und versuche es dann erneut. Dein Standort und das Ziel müssen beide in heruntergeladenen Regionen liegen.</string>
+    <string name="planner_error_not_routable_title">Keine passende Straße in der Nähe</string>
+    <string name="planner_error_not_routable_hint">Dein Standort oder das Ziel ist zu weit von einer Straße oder einem Weg entfernt, den du mit dieser Fortbewegungsart nutzen kannst. Wähle einen anderen Ort oder eine andere Fortbewegungsart.</string>
+    <string name="planner_error_no_path_title">Keine Route gefunden</string>
+    <string name="planner_error_no_path_hint">Diese Orte sind mit dieser Fortbewegungsart nicht verbunden. Versuche eine andere Fortbewegungsart.</string>
+    <string name="planner_error_other_title">Etwas ist schiefgegangen</string>
+
+    <string name="travel_mode_car">Auto</string>
+    <string name="travel_mode_bike">Fahrrad</string>
+    <string name="travel_mode_foot">Zu Fuß</string>
+    <string name="travel_mode_label">Fortbewegungsart</string>
+
+    <!-- Navigation -->
+    <string name="guidance_waiting_location">Warte auf deine Position …</string>
+    <string name="guidance_rerouting">Neue Route wird gesucht …</string>
+    <string name="guidance_reroute_failed">Noch keine neue Route gefunden. Fahre weiter, ich versuche es erneut.</string>
+    <string name="guidance_arrived">Du bist am Ziel</string>
+    <string name="guidance_arrived_at">Du bist angekommen: %1$s</string>
+    <string name="guidance_end">Beenden</string>
+    <string name="guidance_done">Fertig</string>
+    <string name="guidance_mute">Sprachansagen ausschalten</string>
+    <string name="guidance_unmute">Sprachansagen einschalten</string>
+    <string name="guidance_recenter">Meiner Position folgen</string>
+    <string name="guidance_trip_summary">%1$s · Ankunft %2$s</string>
+    <string name="distance_now">Jetzt</string>
+
+    <string name="decimal_separator">,</string>
+    <string name="distance_meters">%1$d m</string>
+    <string name="distance_kilometers">%1$s km</string>
+    <string name="duration_less_than_a_minute">&lt; 1 Min.</string>
+    <string name="duration_minutes">%1$d Min.</string>
+    <string name="duration_hours">%1$d Std.</string>
+    <string name="duration_hours_minutes">%1$d Std. %2$d Min.</string>
+
+    <string name="maneuver_depart">Start</string>
+    <string name="maneuver_depart_street">Starte auf %1$s</string>
+    <string name="maneuver_continue">Geradeaus weiter</string>
+    <string name="maneuver_continue_street">Weiter auf %1$s</string>
+    <string name="maneuver_slight_left">Leicht links abbiegen</string>
+    <string name="maneuver_slight_left_street">Leicht links abbiegen auf %1$s</string>
+    <string name="maneuver_left">Links abbiegen</string>
+    <string name="maneuver_left_street">Links abbiegen auf %1$s</string>
+    <string name="maneuver_sharp_left">Scharf links abbiegen</string>
+    <string name="maneuver_sharp_left_street">Scharf links abbiegen auf %1$s</string>
+    <string name="maneuver_slight_right">Leicht rechts abbiegen</string>
+    <string name="maneuver_slight_right_street">Leicht rechts abbiegen auf %1$s</string>
+    <string name="maneuver_right">Rechts abbiegen</string>
+    <string name="maneuver_right_street">Rechts abbiegen auf %1$s</string>
+    <string name="maneuver_sharp_right">Scharf rechts abbiegen</string>
+    <string name="maneuver_sharp_right_street">Scharf rechts abbiegen auf %1$s</string>
+    <string name="maneuver_u_turn">Wenden</string>
+    <string name="maneuver_u_turn_street">Wenden auf %1$s</string>
+    <string name="maneuver_keep_left">Links halten</string>
+    <string name="maneuver_keep_left_street">Links halten Richtung %1$s</string>
+    <string name="maneuver_keep_right">Rechts halten</string>
+    <string name="maneuver_keep_right_street">Rechts halten Richtung %1$s</string>
+    <string name="maneuver_roundabout">In den Kreisverkehr einfahren</string>
+    <string name="maneuver_roundabout_exit">Im Kreisverkehr die %1$d. Ausfahrt nehmen</string>
+    <string name="maneuver_roundabout_exit_street">Im Kreisverkehr die %1$d. Ausfahrt nehmen auf %2$s</string>
+    <string name="maneuver_arrive">Ziel erreicht</string>
+
+    <string name="spoken_in_distance">In %1$s: %2$s</string>
+    <plurals name="spoken_meters">
+        <item quantity="one">%1$d Meter</item>
+        <item quantity="other">%1$d Metern</item>
+    </plurals>
+    <plurals name="spoken_kilometers">
+        <item quantity="one">%1$d Kilometer</item>
+        <item quantity="other">%1$d Kilometern</item>
+    </plurals>
+    <string name="spoken_kilometers_decimal">%1$s Kilometern</string>
+    <string name="spoken_rerouting">Route wird neu berechnet</string>
+    <string name="spoken_arrived">Du hast dein Ziel erreicht</string>
+</resources>

@@ -1,0 +1,94 @@
+<resources>
+    <!-- Route planner -->
+    <string name="planner_title">Route to %1$s</string>
+    <string name="planner_title_unnamed">Route to the selected place</string>
+    <string name="planner_from_location">From your location</string>
+    <string name="planner_back">Back</string>
+    <string name="planner_locating">Waiting for your location…</string>
+    <string name="planner_routing">Finding a route…</string>
+    <string name="planner_start">Start</string>
+    <string name="planner_show_steps">Show steps</string>
+    <string name="planner_hide_steps">Hide steps</string>
+    <string name="planner_retry">Try again</string>
+    <string name="planner_open_regions">Download maps</string>
+
+    <string name="planner_error_no_location_title">Your location is not available</string>
+    <string name="planner_error_no_location_hint">Turn on location services and allow Pathways to use your location, then try again.</string>
+    <string name="planner_error_no_data_title">No downloaded region covers this route</string>
+    <string name="planner_error_no_data_hint">Download the map of this area, then try again. Your location and the destination both have to be inside downloaded regions.</string>
+    <string name="planner_error_not_routable_title">No suitable road nearby</string>
+    <string name="planner_error_not_routable_hint">Your location or the destination is too far from a road or path you can use with this way of travelling. Choose another place or travel mode.</string>
+    <string name="planner_error_no_path_title">No route found</string>
+    <string name="planner_error_no_path_hint">These places are not connected for this way of travelling. Try another travel mode.</string>
+    <string name="planner_error_other_title">Something went wrong</string>
+
+    <string name="travel_mode_car">Car</string>
+    <string name="travel_mode_bike">Bike</string>
+    <string name="travel_mode_foot">On foot</string>
+    <string name="travel_mode_label">Travel mode</string>
+
+    <!-- Guidance -->
+    <string name="guidance_waiting_location">Waiting for your position…</string>
+    <string name="guidance_rerouting">Finding a new route…</string>
+    <string name="guidance_reroute_failed">No new route found yet. Keep going, I will try again.</string>
+    <string name="guidance_arrived">You have arrived</string>
+    <string name="guidance_arrived_at">You have arrived at %1$s</string>
+    <string name="guidance_end">End</string>
+    <string name="guidance_done">Done</string>
+    <string name="guidance_mute">Mute voice guidance</string>
+    <string name="guidance_unmute">Turn on voice guidance</string>
+    <string name="guidance_recenter">Follow my position</string>
+    <string name="guidance_trip_summary">%1$s · arrive %2$s</string>
+    <string name="distance_now">Now</string>
+
+    <!-- Distances and durations. The decimal separator is a resource because common code cannot ask the locale. -->
+    <string name="decimal_separator">.</string>
+    <string name="distance_meters">%1$d m</string>
+    <string name="distance_kilometers">%1$s km</string>
+    <string name="duration_less_than_a_minute">&lt; 1 min</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$d h</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+
+    <!-- What to do at a maneuver. The "_street" variants name the street it leads onto. -->
+    <string name="maneuver_depart">Start</string>
+    <string name="maneuver_depart_street">Head along %1$s</string>
+    <string name="maneuver_continue">Continue straight</string>
+    <string name="maneuver_continue_street">Continue onto %1$s</string>
+    <string name="maneuver_slight_left">Bear left</string>
+    <string name="maneuver_slight_left_street">Bear left onto %1$s</string>
+    <string name="maneuver_left">Turn left</string>
+    <string name="maneuver_left_street">Turn left onto %1$s</string>
+    <string name="maneuver_sharp_left">Turn sharp left</string>
+    <string name="maneuver_sharp_left_street">Turn sharp left onto %1$s</string>
+    <string name="maneuver_slight_right">Bear right</string>
+    <string name="maneuver_slight_right_street">Bear right onto %1$s</string>
+    <string name="maneuver_right">Turn right</string>
+    <string name="maneuver_right_street">Turn right onto %1$s</string>
+    <string name="maneuver_sharp_right">Turn sharp right</string>
+    <string name="maneuver_sharp_right_street">Turn sharp right onto %1$s</string>
+    <string name="maneuver_u_turn">Make a U-turn</string>
+    <string name="maneuver_u_turn_street">Make a U-turn onto %1$s</string>
+    <string name="maneuver_keep_left">Keep left</string>
+    <string name="maneuver_keep_left_street">Keep left onto %1$s</string>
+    <string name="maneuver_keep_right">Keep right</string>
+    <string name="maneuver_keep_right_street">Keep right onto %1$s</string>
+    <string name="maneuver_roundabout">Enter the roundabout</string>
+    <string name="maneuver_roundabout_exit">At the roundabout, take exit %1$d</string>
+    <string name="maneuver_roundabout_exit_street">At the roundabout, take exit %1$d onto %2$s</string>
+    <string name="maneuver_arrive">Arrive at your destination</string>
+
+    <!-- Spoken by the voice guidance. -->
+    <string name="spoken_in_distance">In %1$s: %2$s</string>
+    <plurals name="spoken_meters">
+        <item quantity="one">%1$d meter</item>
+        <item quantity="other">%1$d meters</item>
+    </plurals>
+    <plurals name="spoken_kilometers">
+        <item quantity="one">%1$d kilometer</item>
+        <item quantity="other">%1$d kilometers</item>
+    </plurals>
+    <string name="spoken_kilometers_decimal">%1$s kilometers</string>
+    <string name="spoken_rerouting">Rerouting</string>
+    <string name="spoken_arrived">You have arrived at your destination</string>
+</resources>

@@ -47,6 +47,7 @@ include(":core:location")
 include(":core:map")
 include(":core:search")
 include(":core:routing")
+include(":core:routing-graphhopper")
 
 include(":feature:map")
 include(":feature:regions")
